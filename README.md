@@ -40,6 +40,7 @@ const vineet = {
 
   building:   ["Dopamind", "VibeGF"],
   shipped:    ["QPER Health", "AWGRO", "Arehna", "Car Rental", "…& more"],
+  openSource: ["critpath", "lockreview", "photobox"],
   currently:  "Experimenting with AI, turning ideas into real products",
 };
 ```
@@ -99,18 +100,64 @@ Large-scale healthcare platform — **GraphQL APIs for web, REST for iOS**, Stri
 
 </td>
 </tr>
+</table>
+
+<br/>
+
+<!-- ══════════════════ OPEN SOURCE ══════════════════ -->
+
+## 📦 &nbsp;Open Source — published on npm
+
+<table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🛠️ Open Source — CLIs on npm
+### 🖼️ photobox &nbsp;<sub>`React`</sub>
 
-**[`critpath`](https://www.npmjs.com/package/critpath)** — everyone knows CI takes 22 minutes; nobody knows *which* 22 minutes. Reads the GitHub Actions API and prints the chain of jobs that actually decided wall time.
-**[`lockreview`](https://www.npmjs.com/package/lockreview)** — nobody reviews a 4,000-line lockfile diff. This reads it for you and surfaces the handful of lines worth a second look: new install scripts, ownership changes, licence changes, advisories.
+**An image viewer for React that is all props.** Groups, zoom, pan, pinch, rotate, fullscreen, share, thumbnails, custom header actions and a feedback bar — every one of them a prop that *removes* the feature instead of hiding it.
+
+Zero runtime dependencies. ESM + CJS + types, `"use client"` baked in, so it drops into the **Next.js App Router** unwrapped.
+
+```tsx
+<ImageViewer images={images} {...viewer.props} />
+```
+
+<img src="https://skillicons.dev/icons?i=react,ts,nextjs" height="32" />
+&nbsp;
+<a href="https://www.npmjs.com/package/photobox"><img src="https://img.shields.io/npm/v/photobox?style=for-the-badge&label=photobox&color=CB3837&logo=npm&logoColor=white" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⏱️ critpath &nbsp;<sub>`CLI`</sub>
+
+**Everyone knows CI takes 22 minutes; nobody knows *which* 22 minutes.** The Actions tab lists jobs and durations — the one view that cannot answer it, because a job running in parallel costs you nothing.
+
+Reads the GitHub Actions API and prints the chain of jobs that actually decided wall time, the queue time, and the billable minutes. Ships as a GitHub Action with a `--budget` gate.
+
+```yaml
+uses: vineetdev02/critpath@v0.1.4
+```
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs,githubactions" height="32" />
 &nbsp;
 <a href="https://www.npmjs.com/package/critpath"><img src="https://img.shields.io/npm/v/critpath?style=for-the-badge&label=critpath&color=CB3837&logo=npm&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔒 lockreview &nbsp;<sub>`CLI`</sub>
+
+**Nobody reviews a 4,000-line lockfile diff** — GitHub shows a wall of JSON, the reviewer types LGTM, and a package nobody has heard of arrives with a `postinstall` script.
+
+`npx lockreview` reads it instead and surfaces the handful of lines worth a second look: a package that **gained an install script**, an account that **gained publish rights**, a **licence change**, advisories introduced — and advisories *fixed*, which nothing else bothers to tell you. Reads **npm, pnpm, yarn, bun and deno** lockfiles.
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs,githubactions" height="32" />
+&nbsp;
 <a href="https://www.npmjs.com/package/lockreview"><img src="https://img.shields.io/npm/v/lockreview?style=for-the-badge&label=lockreview&color=CB3837&logo=npm&logoColor=white" /></a>
+<a href="https://www.npmjs.com/~vindev02"><img src="https://img.shields.io/badge/more%20on%20npm-vindev02-8B5CF6?style=for-the-badge&logo=npm&logoColor=white" /></a>
 
 </td>
 </tr>
