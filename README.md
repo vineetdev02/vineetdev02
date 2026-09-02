@@ -267,10 +267,6 @@ uses: vineetdev02/critpath@v0.1.4
 <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vineetdev02&theme=github_dark" />
 <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vineetdev02&theme=github_dark" />
 
-<br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=vineetdev02&bg_color=0D1117&color=8B5CF6&line=EC4899&point=FFFFFF&area=true&hide_border=true" />
-
 </div>
 
 <br/>
