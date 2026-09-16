@@ -254,23 +254,6 @@ uses: vineetdev02/critpath@v0.1.4
 
 <br/>
 
-<!-- ══════════════════ STATS ══════════════════ -->
-
-## 📊 &nbsp;GitHub Stats
-
-<div align="center">
-
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vineetdev02&theme=github_dark" />
-
-<br/>
-
-<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vineetdev02&theme=github_dark" />
-<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vineetdev02&theme=github_dark" />
-
-</div>
-
-<br/>
-
 <!-- ══════════════════ CONNECT ══════════════════ -->
 
 ## 🌐 &nbsp;Let's Connect
